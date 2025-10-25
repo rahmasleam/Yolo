@@ -9,6 +9,7 @@ Currently, only object detection is supported:
 - [x] Object Detection 🦾
 - [ ] Classification (coming soon) 🧠
 - [x] Segmentation (coming soon) 🖼️
+- [x] Pose
 
 ## Workflow
 
